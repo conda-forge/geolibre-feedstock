@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.14.0"
+  version: "3.15.0"
   python_min: "3.11"
 package:
   name: geolibre
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/geolibre/geolibre-${{ version }}.tar.gz
-  sha256: 662d793f6d3729dcf4b4ac32f6998b21a4eb2443e069fe416955455e8c3fe17e
+  sha256: d8b191b7deaa359f899cb661c4fe34bb4bdda62f132efec0933a4f3c5f6b19b1
 
 build:
   number: 0
